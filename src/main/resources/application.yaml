@@ -1,0 +1,10 @@
+bot:
+  username: "mafia_signing_bot"
+  token: "7773604031:AAFbNyvNjz04CbmCOASmBQhHvsuxrjCQbR4"
+  id:
+    id_reds: -1001934518633
+    id_bot: 471286049
+  cron:
+    player_list: "*/20 * * * * *"
+    monday: "*/10 * * * * *"
+    thursday: ""
